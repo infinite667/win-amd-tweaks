@@ -1,5 +1,7 @@
 # AMD Radeon Tweaks – Performance
 
+> A Windows batch utility for applying or reverting selected AMD Radeon and display settings.
+
 A Windows batch script designed to apply or revert a collection of AMD Radeon driver and Windows registry settings.
 
 The project focuses on experimenting with GPU power-management behavior, driver preferences, clock gating, PCIe power management, and Windows display configuration.
