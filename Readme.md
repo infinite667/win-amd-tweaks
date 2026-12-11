@@ -19,21 +19,12 @@
 - [Installation](#installation)
 - [Usage](#usage)
 - [Technical Overview](#technical-overview)
-  - [1. AMD Driver Preferences](#1-amd-driver-preferences)
-  - [2. GPU Power Management](#2-gpu-power-management)
-  - [3. PCIe Power Management](#3-pcie-power-management)
-  - [4. Clock Gating](#4-clock-gating)
-  - [5. Power Gating](#5-power-gating)
-  - [6. Display Configuration](#6-display-configuration)
-  - [7. AMD Windows Services](#7-amd-windows-services)
-  - [8. Windows MPO](#8-windows-mpo)
 - [Troubleshooting](#troubleshooting)
-  - [Script closes after requesting administrator privileges](#script-closes-after-requesting-administrator-privileges)
-  - [AMD GPU not detected](#amd-gpu-not-detected)
-  - [Registry changes do not appear to have an effect](#registry-changes-do-not-appear-to-have-an-effect)
-- [Disclaimer](#disclaimer)
 - [Credits](#credits)
-- [Maintainer](#maintainer)
+- [Disclaimer](#disclaimer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
@@ -44,7 +35,6 @@ A Windows batch script designed to apply or revert a collection of AMD Radeon dr
 The project focuses on experimenting with GPU power-management behavior, driver preferences, clock gating, PCIe power management, and Windows display configuration.
 
 > **Disclaimer:** This is an experimental tweaking script. The registry settings are largely undocumented, driver-dependent, and not guaranteed to improve performance. Use at your own risk.
-
 
 ## Features
 
@@ -152,6 +142,16 @@ Some registry values may not be supported by your driver or hardware. A Windows 
 
 ---
 
+## Credits
+
+**Author:** infinite667
+
+**Project:** AMD Radeon Tweaks – Performance 
+
+**GitHub:** [github.com/infinite667](https://github.com/infinite667)
+
+Contributions, testing feedback, and technical discussions are welcome.
+
 ## Disclaimer
 
 This project is provided for educational and experimental purposes.
@@ -164,16 +164,8 @@ Use at your own discretion.
 
 ---
 
-## Credits
+## Researcher
 
-**Author:** infinite667
+**Murat Mehmeti** — [infinite667](https://github.com/infinite667)
 
-**Project:** AMD Radeon Tweaks – Performance 
-
-**GitHub:** [github.com/infinite667](https://github.com/infinite667)
-
-Contributions, testing feedback, and technical discussions are welcome.
-
-## Maintainer
-
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
