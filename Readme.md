@@ -1,4 +1,4 @@
-# AMD Radeon Tweaks – Performance
+<h1 align="center">AMD Radeon Tweaks – Performance</h1>
 
 <div align="center">
 
