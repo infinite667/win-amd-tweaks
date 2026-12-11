@@ -1,5 +1,42 @@
 # AMD Radeon Tweaks – Performance
 
+<div align="center">
+
+![Language: Batchfile](https://img.shields.io/badge/Language-Batchfile-6D4C41?style=flat-square) ![Target: Windows](https://img.shields.io/badge/Target-Windows-0078D6?style=flat-square) ![Project: Windows System Tweaks](https://img.shields.io/badge/Project-Windows%20System%20Tweaks-5B6CFF?style=flat-square)
+
+*A Windows batch utility for applying or reverting selected AMD Radeon and display settings.*
+
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
+
+</div>
+
+---
+
+## Table of Contents
+
+- [Features](#features)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Technical Overview](#technical-overview)
+  - [1. AMD Driver Preferences](#1-amd-driver-preferences)
+  - [2. GPU Power Management](#2-gpu-power-management)
+  - [3. PCIe Power Management](#3-pcie-power-management)
+  - [4. Clock Gating](#4-clock-gating)
+  - [5. Power Gating](#5-power-gating)
+  - [6. Display Configuration](#6-display-configuration)
+  - [7. AMD Windows Services](#7-amd-windows-services)
+  - [8. Windows MPO](#8-windows-mpo)
+- [Troubleshooting](#troubleshooting)
+  - [Script closes after requesting administrator privileges](#script-closes-after-requesting-administrator-privileges)
+  - [AMD GPU not detected](#amd-gpu-not-detected)
+  - [Registry changes do not appear to have an effect](#registry-changes-do-not-appear-to-have-an-effect)
+- [Disclaimer](#disclaimer)
+- [Credits](#credits)
+- [Maintainer](#maintainer)
+
+---
+
 > A Windows batch utility for applying or reverting selected AMD Radeon and display settings.
 
 A Windows batch script designed to apply or revert a collection of AMD Radeon driver and Windows registry settings.
@@ -8,7 +45,6 @@ The project focuses on experimenting with GPU power-management behavior, driver 
 
 > **Disclaimer:** This is an experimental tweaking script. The registry settings are largely undocumented, driver-dependent, and not guaranteed to improve performance. Use at your own risk.
 
----
 
 ## Features
 
@@ -137,3 +173,7 @@ Use at your own discretion.
 **GitHub:** [github.com/infinite667](https://github.com/infinite667)
 
 Contributions, testing feedback, and technical discussions are welcome.
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
